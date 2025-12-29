@@ -6,6 +6,7 @@ using StudentPortal.Models;
 namespace StudentPortal.Controllers
 {
     public class StudentsController : Controller
+        //hello
     {
         private readonly ApplicationDbContext _context;
 
