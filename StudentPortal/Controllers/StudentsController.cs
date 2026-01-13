@@ -32,14 +32,16 @@ namespace StudentPortal.Controllers
             if (!ModelState.IsValid)
                 return View(student);
 
-            student.Id = Guid.NewGuid();
+            student.Id = Guid.NewGuid();   //dsddsssdffv
             _context.Students.Add(student);
             await _context.SaveChangesAsync();
 
-            return RedirectToAction(nameof(Index));
+            return RedirectToAction(nameof(Index));//sadaad
         }
+        public helloworld{
+            }
 
-   
+   //hello hi bye bye
         public async Task<IActionResult> Edit(Guid id)
         {
             var student = await _context.Students.FindAsync(id);
